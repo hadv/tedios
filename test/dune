@@ -1,0 +1,12 @@
+(test
+ (name test_consensus)
+ (modules test_consensus)
+ (libraries helios_consensus)
+ (preprocess (pps lwt_ppx)))
+
+(test
+ (name test_multi_client)
+ (modules test_multi_client)
+ (libraries helios_consensus lwt lwt.unix)
+ (preprocess (pps lwt_ppx)))
+

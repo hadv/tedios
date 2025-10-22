@@ -1,0 +1,18 @@
+(executable
+ (name simple_example)
+ (modules simple_example)
+ (libraries helios_consensus lwt lwt.unix)
+ (preprocess (pps lwt_ppx)))
+
+(executable
+ (name process_manager_example)
+ (modules process_manager_example)
+ (libraries helios_consensus lwt lwt.unix)
+ (preprocess (pps lwt_ppx)))
+
+(executable
+ (name consensus_scenarios)
+ (modules consensus_scenarios)
+ (libraries helios_consensus lwt lwt.unix)
+ (preprocess (pps lwt_ppx)))
+

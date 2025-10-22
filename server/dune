@@ -1,0 +1,5 @@
+(executable
+ (name main)
+ (modules main)
+ (libraries lwt lwt.unix helios_consensus)
+ (preprocess (pps lwt_ppx)))

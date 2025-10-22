@@ -1,0 +1,47 @@
+# Dune build artifacts
+_build/
+*.install
+*.merlin
+
+# OCaml artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.a
+*.o
+*.so
+*.annot
+*.cmt
+*.cmti
+*.byte
+*.native
+
+# Opam
+*.opam
+!dune-project
+_opam/
+
+# Editor files
+.DS_Store
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+

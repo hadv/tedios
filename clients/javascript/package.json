@@ -1,0 +1,20 @@
+{
+  "name": "helios-consensus-client-examples",
+  "version": "1.0.0",
+  "description": "JavaScript client examples for Helios Multi-Consensus RPC Server",
+  "main": "example.js",
+  "scripts": {
+    "start": "node example.js",
+    "web3": "node -e \"require('./example.js').exampleWeb3()\"",
+    "ethers": "node -e \"require('./example.js').exampleEthers()\"",
+    "fetch": "node -e \"require('./example.js').exampleRawFetch()\""
+  },
+  "keywords": ["ethereum", "helios", "consensus", "rpc", "web3"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "web3": "^4.0.0",
+    "ethers": "^6.0.0"
+  }
+}
+

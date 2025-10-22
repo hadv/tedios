@@ -1,0 +1,7 @@
+(library
+ (name helios_consensus)
+ (public_name helios_consensus)
+ (modules types consensus applicative helios_client http_client multi_consensus_client helios_process_manager helios_consensus)
+ (libraries lwt lwt.unix)
+ (preprocess (pps lwt_ppx)))
+
